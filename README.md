@@ -1,16 +1,168 @@
-# React + Vite
+# 💱 Currency Converter
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive Currency Converter built with **React**, **Tailwind CSS**, and **JavaScript**. This application fetches real-time exchange rates from the Currency API and allows users to convert currencies instantly with a clean and intuitive interface.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- 🌍 Real-time currency exchange rates
+- 💱 Convert between multiple international currencies
+- 🔄 Swap currencies with a single click
+- 📈 Live exchange rate display
+- 🎨 Responsive and modern UI
+- ⚛️ Built using React Functional Components
+- 🪝 Custom React Hook for API fetching
+- 💨 Styled with Tailwind CSS
+- ⚡ Fast and lightweight
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📸 Preview
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+![Currency Converter Screenshot](./screenshot.png)
+
+
+
+---
+
+## 🛠️ Tech Stack
+
+- React.js
+- JavaScript (ES6+)
+- Tailwind CSS
+- HTML5
+- Currency API
+
+---
+
+## 📂 Project Structure
+
+```
+src/
+│
+├── components/
+│   └── InputBox.jsx
+│
+├── hooks/
+│   └── useCurrencyInfo.js
+│
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/your-username/currency-converter.git
+```
+
+Go to the project folder
+
+```bash
+cd currency-converter
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Start the development server
+
+```bash
+npm run dev
+```
+
+Open your browser
+
+```
+http://localhost:5173
+```
+
+---
+
+## 🌐 API Used
+
+Exchange rates are fetched from the Currency API.
+
+```
+https://github.com/fawazahmed0/currency-api
+```
+
+Example Endpoint
+
+```
+https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json
+```
+
+---
+
+## 💻 How It Works
+
+1. Select the source currency.
+2. Enter the amount.
+3. Select the destination currency.
+4. The converted amount is calculated instantly.
+5. Click the **Swap** button to exchange source and destination currencies.
+
+---
+
+## 📚 React Concepts Used
+
+- useState
+- useEffect
+- Custom Hooks
+- Props
+- Controlled Components
+- Component Reusability
+- Event Handling
+- Conditional Rendering
+
+---
+
+## 🎯 Future Improvements
+
+- ⭐ Favorite currencies
+- 🌙 Dark / Light mode
+- 📊 Currency charts
+- 📈 Historical exchange rates
+- 🔍 Currency search
+- 🌎 Country flags
+- 📱 PWA support
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome.
+
+1. Fork the repository.
+2. Create your feature branch.
+3. Commit your changes.
+4. Push to your branch.
+5. Open a Pull Request.
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 👨‍💻 Author
+
+**Krutik Patel**
+
+GitHub: https://github.com/krutikp0
+
+---
+
+### ⭐ If you like this project, don't forget to give it a star!
