@@ -20,9 +20,9 @@ A modern and responsive Currency Converter built with **React**, **Tailwind CSS*
 
 ## 📸 Preview
 
-![Currency Converter Screenshot](./Screenshot 2026-08-04 233805.png)
+![Currency Converter Screenshot]
 
-
+<img width="1915" height="911" alt="image" src="https://github.com/user-attachments/assets/b9878c58-63b3-46cb-99ab-355a7e8c26de" />
 
 ---
 
