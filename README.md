@@ -20,7 +20,7 @@ A modern and responsive Currency Converter built with **React**, **Tailwind CSS*
 
 ## 📸 Preview
 
-![Currency Converter Screenshot](./screenshot.png)
+![Currency Converter Screenshot](./Screenshot 2026-08-04 233805.png)
 
 
 
